@@ -39,7 +39,7 @@ No account, no install wizard, no cost. Unzip and run.
 | Download | Size | Best for |
 | --- | --- | --- |
 | **Self-contained** | ~66 MB | Most people. Runs anywhere, nothing to install. |
-| **Framework-dependent** | ~3 MB | You already have (or don't mind installing) the free [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0). Windows will offer to install it on first run. |
+| **Framework-dependent** | ~3 MB | You already have (or don't mind installing) the free [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Windows will offer to install it on first run. |
 
 Both are the exact same app — the only difference is whether the .NET runtime is
 bundled inside or shared with your PC.
@@ -137,7 +137,7 @@ Finding" and the cell turns green on the spot.
 <details>
 <summary>Build from source</summary>
 
-Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) on Windows.
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) on Windows.
 
 ```powershell
 dotnet build CklViewer.slnx
@@ -148,7 +148,7 @@ dotnet run --project src/CklViewer
 ### Publishing
 
 **Framework-dependent single file (~10 MB)** — needs the
-[.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) on the
+[.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) on the
 target machine:
 
 ```powershell
@@ -185,7 +185,7 @@ tests/CklViewer.Tests/  Round-trip, benchmark import, Excel import, merge,
                         SCAP, report, filtering, security, and UI tests
 ```
 
-Built with C# / .NET 8 / WPF. Two third-party dependencies, both for Excel:
+Built with C# / .NET 10 / WPF. Two third-party dependencies, both for Excel:
 [ClosedXML](https://github.com/ClosedXML/ClosedXML) for reading and writing
 workbooks, and
 [DocumentFormat.OpenXml](https://github.com/dotnet/Open-XML-SDK) to inject the
